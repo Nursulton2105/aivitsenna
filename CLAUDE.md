@@ -174,3 +174,15 @@ Demo user exists: `demo` / `demo12345`, female profile, age 47, glucose 186, BP 
 - Faol dorilar card: Metformin/Lisinopril/Aspirin rows with level-note badges
 - Qon tahlili card: HGB (level-medium) + Glyukoza (level-high) rows
 - Organlar holati card: 4 colored dot+label pairs (Yurak amber, O'pka/Jigar/Buyrak green)
+
+## Session 6 - Step 8
+- Added: Alert model (diabetes/models.py)
+- Added: /alerts/ view and template
+- Added: Auto-alert logic in checkin save
+- Added: Bell icon in base.html nav
+- Current URLs: /doctor/, /doctor/patient/<id>/,
+  /doctor/patient/<id>/simulation/,
+  /doctor/patient/<id>/timeline/,
+  /checkin/, /patient/timeline/, /alerts/
+- Demo logins: doctor1/Doctor123!, 
+  aziz/Patient123!
